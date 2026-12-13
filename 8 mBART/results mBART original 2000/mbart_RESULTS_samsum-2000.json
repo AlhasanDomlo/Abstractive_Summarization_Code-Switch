@@ -1,0 +1,89 @@
+{
+    "summarization": {
+        "model_used": "facebook/mbart-large-50",
+        "dataset_file": "samsum-test.jsonl",
+        "language": "English",
+        "prompt_template": null,
+        "gpu_info": "Current GPU: 1 × NVIDIA L4",
+        "specified num_samples": 2000,
+        "Number of valid generated summaries": 819,
+        "Number of valid reference summaries": 819,
+        "summarization_elapsed_time": "seconds: 1117.25 = minutes: 18.62 = hours: 0.31"
+    },
+    "evaluation": {
+        "rouge": {
+            "rouge1": 0.28790664797862175,
+            "rouge2": 0.08588140885631237,
+            "rougeL": 0.21935980335614447,
+            "rougeLsum": 0.21935980335614447
+        },
+        "bertscore": {
+            "precision": 0.848353718881642,
+            "recall": 0.9017136154448447,
+            "f1": 0.8738885753320687
+        },
+        "BERTscor_model_type": "xlm-roberta-large",
+        "device info": "ROUGE: CPU (x86_64); BERTScore: cuda",
+        "num_samples": 819,
+        "evaluation_elapsed_time": "seconds: 8.08 = minutes: 0.13 = hours: 0.00",
+        "For LaTeX": "R1: 28.79 \\ R2: 8.59 \\ RL: 21.94 \\[6pt] P: 84.84 \\ R: 90.17 \\ F1: 87.39",
+        "rouge_num_samples": 819,
+        "rouge_protocol": {
+            "name": "unicode_rouge_v1",
+            "implementation": "rouge-score",
+            "rouge_score_version": "0.1.2",
+            "regex_version": "2024.11.6",
+            "python_version": "3.12.11",
+            "unicode_version": "15.0.0",
+            "token_pattern": "[\\p{L}\\p{N}][\\p{L}\\p{M}\\p{N}]*",
+            "normalization": "NFC + lowercase; retain combining marks",
+            "use_stemmer": false,
+            "aggregation": "arithmetic mean of per-document F1",
+            "scale": "0-1",
+            "newlines": "replace LF with space, as in original notebook",
+            "invalid_reference_policy": "exclude if no Unicode word tokens",
+            "empty_prediction_policy": "include with zero ROUGE scores"
+        },
+        "bertscore_provenance": {
+            "status": "recomputed",
+            "num_samples": 819,
+            "model": "xlm-roberta-large",
+            "hash": "xlm-roberta-large_L17_no-idf_version=0.3.12(hug_trans=4.48.3)",
+            "device": "cuda",
+            "idf": false,
+            "rescale_with_baseline": false,
+            "bert_score_version": "0.3.13",
+            "transformers_version": "4.48.3",
+            "torch_version": "2.8.0+cu128",
+            "batch_size": 32,
+            "empty_prediction_policy": "zero"
+        },
+        "rouge_elapsed_seconds": 0.6936943669998072,
+        "input_sha256": "a193c7743fa893007009381998f7839ed1c02a4844359108ab01472830c4fc79",
+        "input_filename": "mbart_summaries_samsum-2000.jsonl",
+        "quality_control": {
+            "invalid_references_excluded": 0,
+            "empty_predictions_all_rows": 0,
+            "predictions_without_word_tokens_valid_rows": 0
+        },
+        "per_sample_file": "per_sample/mbart_RESULTS_samsum-2000_per_sample.jsonl"
+    },
+    "evaluation_previous": {
+        "rouge": {
+            "rouge1": 0.29831735307605545,
+            "rouge2": 0.08947928034530817,
+            "rougeL": 0.2254965993027021,
+            "rougeLsum": 0.22540839139412588
+        },
+        "bertscore": {
+            "precision": 0.8483536243438721,
+            "recall": 0.9017135500907898,
+            "f1": 0.8738885521888733
+        },
+        "BERTscor_model_type": "xlm-roberta-large",
+        "device info": "GPU: 1 × NVIDIA L4",
+        "num_samples": 819,
+        "evaluation_elapsed_time": "seconds: 9.64 = minutes: 0.16 = hours: 0.00",
+        "For LaTeX": "R1: 29.83 \\ R2: 8.95 \\ RL: 22.55 \\[6pt] P: 84.84 \\ R: 90.17 \\ F1: 87.39"
+    }
+}

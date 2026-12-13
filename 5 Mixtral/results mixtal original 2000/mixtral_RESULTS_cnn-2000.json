@@ -1,0 +1,89 @@
+{
+    "summarization": {
+        "model_used": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+        "dataset_file": "cnn-test.jsonl",
+        "language": "English",
+        "prompt_template": "Summarize this news article into abstractive and informative summary that showing the highlights of the article:",
+        "gpu_info": "Current GPU: 4 × NVIDIA L40S",
+        "specified num_samples": 2000,
+        "Number of valid generated summaries": 2000,
+        "Number of valid reference summaries": 2000,
+        "summarization_elapsed_time": "seconds: 1746.08 = minutes: 29.10 = hours: 0.49"
+    },
+    "evaluation": {
+        "rouge": {
+            "rouge1": 0.3585812409371731,
+            "rouge2": 0.1528820877484072,
+            "rougeL": 0.23257974282567018,
+            "rougeLsum": 0.23257974282567018
+        },
+        "bertscore": {
+            "precision": 0.8657655525505543,
+            "recall": 0.9026682759523392,
+            "f1": 0.8837071857154369
+        },
+        "BERTscor_model_type": "xlm-roberta-large",
+        "device info": "ROUGE: CPU (x86_64); BERTScore: cuda",
+        "num_samples": 2000,
+        "evaluation_elapsed_time": "seconds: 45.03 = minutes: 0.75 = hours: 0.01",
+        "For LaTeX": "R1: 35.86 \\ R2: 15.29 \\ RL: 23.26 \\[6pt] P: 86.58 \\ R: 90.27 \\ F1: 88.37",
+        "rouge_num_samples": 2000,
+        "rouge_protocol": {
+            "name": "unicode_rouge_v1",
+            "implementation": "rouge-score",
+            "rouge_score_version": "0.1.2",
+            "regex_version": "2024.11.6",
+            "python_version": "3.12.11",
+            "unicode_version": "15.0.0",
+            "token_pattern": "[\\p{L}\\p{N}][\\p{L}\\p{M}\\p{N}]*",
+            "normalization": "NFC + lowercase; retain combining marks",
+            "use_stemmer": false,
+            "aggregation": "arithmetic mean of per-document F1",
+            "scale": "0-1",
+            "newlines": "replace LF with space, as in original notebook",
+            "invalid_reference_policy": "exclude if no Unicode word tokens",
+            "empty_prediction_policy": "include with zero ROUGE scores"
+        },
+        "bertscore_provenance": {
+            "status": "recomputed",
+            "num_samples": 2000,
+            "model": "xlm-roberta-large",
+            "hash": "xlm-roberta-large_L17_no-idf_version=0.3.12(hug_trans=4.48.3)",
+            "device": "cuda",
+            "idf": false,
+            "rescale_with_baseline": false,
+            "bert_score_version": "0.3.13",
+            "transformers_version": "4.48.3",
+            "torch_version": "2.8.0+cu128",
+            "batch_size": 32,
+            "empty_prediction_policy": "zero"
+        },
+        "rouge_elapsed_seconds": 7.687850824000179,
+        "input_sha256": "e73443761c3204789877c1b06010acda912b8966305776a567f7e4e5620082b7",
+        "input_filename": "mixtral_summaries_cnn-2000.jsonl",
+        "quality_control": {
+            "invalid_references_excluded": 0,
+            "empty_predictions_all_rows": 0,
+            "predictions_without_word_tokens_valid_rows": 0
+        },
+        "per_sample_file": "per_sample/mixtral_RESULTS_cnn-2000_per_sample.jsonl"
+    },
+    "evaluation_previous": {
+        "rouge": {
+            "rouge1": 0.3727991234091991,
+            "rouge2": 0.15810542449755294,
+            "rougeL": 0.23913888121531668,
+            "rougeLsum": 0.23921865631978578
+        },
+        "bertscore": {
+            "precision": 0.8657656311988831,
+            "recall": 0.902668297290802,
+            "f1": 0.8837072849273682
+        },
+        "BERTscor_model_type": "xlm-roberta-large",
+        "device info": "GPU: 1 × NVIDIA L4",
+        "num_samples": 2000,
+        "evaluation_elapsed_time": "seconds: 51.76 = minutes: 0.86 = hours: 0.01",
+        "For LaTeX": "R1: 37.28 \\ R2: 15.81 \\ RL: 23.91 \\[6pt] P: 86.58 \\ R: 90.27 \\ F1: 88.37"
+    }
+}

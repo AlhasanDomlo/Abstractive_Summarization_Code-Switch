@@ -1,0 +1,11 @@
+Why do we have Mixtral 800 original and Mixtral 2000 original?
+
+Initially we did evaluation on 2000 documents sample
+Then we decreased volume into 800 documents sample
+
+We found no noticeable difference in scores regarding ROUGE and BERTScore
+
+So later we decreased volume for future evaluations samples 
+and kept the results in Mixtral folder as proof that change in sample size does not affect the results
+
+

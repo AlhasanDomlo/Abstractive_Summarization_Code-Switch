@@ -1,0 +1,97 @@
+{
+    "summarization": {
+        "summarization model": "humain-ai/ALLaM-7B-Instruct-preview",
+        "model revision": "a28dd1e67420cde72d3629c8633a974cf7d9c366",
+        "dataset file": "cnn-EN_codeswitch_UD.jsonl",
+        "prompt template": "Summarize this news article into abstractive and informative summary that showing the highlights of the article:",
+        "device info": "GPU: 1 × NVIDIA L4",
+        "batch size": 4,
+        "user-specified num_samples": 800,
+        "max_input_tokens": 2048,
+        "max_new_tokens": 200,
+        "do_sample": true,
+        "temperature": 0.1,
+        "top_k": 50,
+        "top_p": 1.0,
+        "repetition_penalty": 1.0,
+        "valid generated summaries": 800,
+        "valid reference summaries": 800,
+        "summarization_elapsed_time": "seconds: 4228.09 = minutes: 70.47 = hours: 1.17"
+    },
+    "evaluation": {
+        "rouge": {
+            "rouge1": 0.2154530308767471,
+            "rouge2": 0.07847865588057629,
+            "rougeL": 0.15038457876190803,
+            "rougeLsum": 0.15038457876190803
+        },
+        "bertscore": {
+            "precision": 0.847324436083436,
+            "recall": 0.8938609632849693,
+            "f1": 0.8698278152942658
+        },
+        "BERTscor_model_type": "xlm-roberta-large",
+        "device info": "ROUGE: CPU (x86_64); BERTScore: cuda",
+        "num_samples": 800,
+        "evaluation_elapsed_time": "seconds: 16.25 = minutes: 0.27 = hours: 0.00",
+        "For LaTeX": "R1: 21.55 \\ R2: 7.85 \\ RL: 15.04 \\[6pt] P: 84.73 \\ R: 89.39 \\ F1: 86.98",
+        "rouge_num_samples": 800,
+        "rouge_protocol": {
+            "name": "unicode_rouge_v1",
+            "implementation": "rouge-score",
+            "rouge_score_version": "0.1.2",
+            "regex_version": "2024.11.6",
+            "python_version": "3.12.11",
+            "unicode_version": "15.0.0",
+            "token_pattern": "[\\p{L}\\p{N}][\\p{L}\\p{M}\\p{N}]*",
+            "normalization": "NFC + lowercase; retain combining marks",
+            "use_stemmer": false,
+            "aggregation": "arithmetic mean of per-document F1",
+            "scale": "0-1",
+            "newlines": "replace LF with space, as in original notebook",
+            "invalid_reference_policy": "exclude if no Unicode word tokens",
+            "empty_prediction_policy": "include with zero ROUGE scores"
+        },
+        "bertscore_provenance": {
+            "status": "recomputed",
+            "num_samples": 800,
+            "model": "xlm-roberta-large",
+            "hash": "xlm-roberta-large_L17_no-idf_version=0.3.12(hug_trans=4.48.3)",
+            "device": "cuda",
+            "idf": false,
+            "rescale_with_baseline": false,
+            "bert_score_version": "0.3.13",
+            "transformers_version": "4.48.3",
+            "torch_version": "2.8.0+cu128",
+            "batch_size": 32,
+            "empty_prediction_policy": "zero"
+        },
+        "rouge_elapsed_seconds": 2.082061778000025,
+        "input_sha256": "2a4332e405d6bdb0a1933243d8f3e3ece674dff17e702b4d8b15cf6e5a1a9bf7",
+        "input_filename": "ALLaM_summaries_cnn-EN_codeswitch_UD.jsonl",
+        "quality_control": {
+            "invalid_references_excluded": 0,
+            "empty_predictions_all_rows": 0,
+            "predictions_without_word_tokens_valid_rows": 0
+        },
+        "per_sample_file": "per_sample/ALLaM_RESULTS_cnn-EN_codeswitch_UD_per_sample.jsonl"
+    },
+    "evaluation_previous": {
+        "rouge": {
+            "rouge1": 0.2300059464607064,
+            "rouge2": 0.08290861554878469,
+            "rougeL": 0.15967750920638338,
+            "rougeLsum": 0.15949237401789398
+        },
+        "bertscore": {
+            "precision": 0.8473244309425354,
+            "recall": 0.8938609957695007,
+            "f1": 0.8698278665542603
+        },
+        "BERTscor_model_type": "xlm-roberta-large",
+        "device info": "GPU: 1 × NVIDIA L4",
+        "num_samples": 800,
+        "evaluation_elapsed_time": "seconds: 17.74 = minutes: 0.30 = hours: 0.00",
+        "For LaTeX": "R1: 23.00 \\ R2: 8.29 \\ RL: 15.97 \\[6pt] P: 84.73 \\ R: 89.39 \\ F1: 86.98"
+    }
+}

@@ -1,0 +1,89 @@
+{
+    "summarization": {
+        "summarization model": "gpt-6.2-sol",
+        "dataset file": "wikilingua-EN_original_UD.jsonl",
+        "prompt template": "Summarize this news in few words:",
+        "device info": "CPU: 4 vCPU (AMD EPYC 7B13); Using OpenAI API",
+        "batch size": 400,
+        "user-specified num_samples": 800,
+        "valid generated summaries": 800,
+        "valid reference summaries": 800,
+        "summarization_elapsed_time": "seconds: 10.26 = minutes: 0.17 = hours: 0.00"
+    },
+    "evaluation": {
+        "rouge": {
+            "rouge1": 0.2114319190909772,
+            "rouge2": 0.04609561161888654,
+            "rougeL": 0.16896697696889734,
+            "rougeLsum": 0.16896697696889734
+        },
+        "bertscore": {
+            "precision": 0.9039365628361702,
+            "recall": 0.8786910834163427,
+            "f1": 0.8908325505256652
+        },
+        "BERTscor_model_type": "xlm-roberta-large",
+        "device info": "ROUGE: CPU (x86_64); BERTScore: cuda",
+        "num_samples": 800,
+        "evaluation_elapsed_time": "seconds: 5.43 = minutes: 0.09 = hours: 0.00",
+        "For LaTeX": "R1: 21.14 \\ R2: 4.61 \\ RL: 16.90 \\[6pt] P: 90.39 \\ R: 87.87 \\ F1: 89.08",
+        "rouge_num_samples": 800,
+        "rouge_protocol": {
+            "name": "unicode_rouge_v1",
+            "implementation": "rouge-score",
+            "rouge_score_version": "0.1.2",
+            "regex_version": "2024.11.6",
+            "python_version": "3.12.11",
+            "unicode_version": "15.0.0",
+            "token_pattern": "[\\p{L}\\p{N}][\\p{L}\\p{M}\\p{N}]*",
+            "normalization": "NFC + lowercase; retain combining marks",
+            "use_stemmer": false,
+            "aggregation": "arithmetic mean of per-document F1",
+            "scale": "0-1",
+            "newlines": "replace LF with space, as in original notebook",
+            "invalid_reference_policy": "exclude if no Unicode word tokens",
+            "empty_prediction_policy": "include with zero ROUGE scores"
+        },
+        "bertscore_provenance": {
+            "status": "recomputed",
+            "num_samples": 800,
+            "model": "xlm-roberta-large",
+            "hash": "xlm-roberta-large_L17_no-idf_version=0.3.12(hug_trans=4.48.3)",
+            "device": "cuda",
+            "idf": false,
+            "rescale_with_baseline": false,
+            "bert_score_version": "0.3.13",
+            "transformers_version": "4.48.3",
+            "torch_version": "2.8.0+cu128",
+            "batch_size": 32,
+            "empty_prediction_policy": "zero"
+        },
+        "rouge_elapsed_seconds": 0.35436298400009036,
+        "input_sha256": "4b296f49fc6299c19957d41c91350d5a51b5294360f87d33ee44492cf3f5bc11",
+        "input_filename": "GPT6-sol_summaries_wikilingua-EN_original_UD.jsonl",
+        "quality_control": {
+            "invalid_references_excluded": 0,
+            "empty_predictions_all_rows": 0,
+            "predictions_without_word_tokens_valid_rows": 0
+        },
+        "per_sample_file": "per_sample/GPT6-sol_RESULTS_wikilingua-EN_original_UD_per_sample.jsonl"
+    },
+    "evaluation_previous": {
+        "rouge": {
+            "rouge1": 0.23829395386605248,
+            "rouge2": 0.051231378981287004,
+            "rougeL": 0.18632361635487804,
+            "rougeLsum": 0.1862432194443811
+        },
+        "bertscore": {
+            "precision": 0.9039366245269775,
+            "recall": 0.8786910772323608,
+            "f1": 0.8908325433731079
+        },
+        "BERTscor_model_type": "xlm-roberta-large",
+        "device info": "GPU: 1 × NVIDIA L4",
+        "num_samples": 800,
+        "evaluation_elapsed_time": "seconds: 6.79 = minutes: 0.11 = hours: 0.00",
+        "For LaTeX": "R1: 23.83 \\ R2: 5.12 \\ RL: 18.63 \\[6pt] P: 90.39 \\ R: 87.87 \\ F1: 89.08"
+    }
+}

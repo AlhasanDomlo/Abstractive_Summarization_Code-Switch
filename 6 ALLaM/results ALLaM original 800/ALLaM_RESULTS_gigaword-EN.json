@@ -1,0 +1,97 @@
+{
+    "summarization": {
+        "summarization model": "humain-ai/ALLaM-7B-Instruct-preview",
+        "model revision": "a28dd1e67420cde72d3629c8633a974cf7d9c366",
+        "dataset file": "gigaword-EN.jsonl",
+        "prompt template": "Summarize this news in few words:",
+        "device info": "GPU: 1 × NVIDIA L4",
+        "batch size": 4,
+        "user-specified num_samples": 800,
+        "max_input_tokens": 2048,
+        "max_new_tokens": 200,
+        "do_sample": true,
+        "temperature": 0.1,
+        "top_k": 50,
+        "top_p": 1.0,
+        "repetition_penalty": 1.0,
+        "valid generated summaries": 800,
+        "valid reference summaries": 800,
+        "summarization_elapsed_time": "seconds: 260.02 = minutes: 4.33 = hours: 0.07"
+    },
+    "evaluation": {
+        "rouge": {
+            "rouge1": 0.26230455672839276,
+            "rouge2": 0.10541980305310245,
+            "rougeL": 0.24091105941037388,
+            "rougeLsum": 0.24091105941037388
+        },
+        "bertscore": {
+            "precision": 0.8794418554753065,
+            "recall": 0.8716644851863384,
+            "f1": 0.875337145254016
+        },
+        "BERTscor_model_type": "xlm-roberta-large",
+        "device info": "ROUGE: CPU (x86_64); BERTScore: cuda",
+        "num_samples": 800,
+        "evaluation_elapsed_time": "seconds: 2.46 = minutes: 0.04 = hours: 0.00",
+        "For LaTeX": "R1: 26.23 \\ R2: 10.54 \\ RL: 24.09 \\[6pt] P: 87.94 \\ R: 87.17 \\ F1: 87.53",
+        "rouge_num_samples": 800,
+        "rouge_protocol": {
+            "name": "unicode_rouge_v1",
+            "implementation": "rouge-score",
+            "rouge_score_version": "0.1.2",
+            "regex_version": "2024.11.6",
+            "python_version": "3.12.11",
+            "unicode_version": "15.0.0",
+            "token_pattern": "[\\p{L}\\p{N}][\\p{L}\\p{M}\\p{N}]*",
+            "normalization": "NFC + lowercase; retain combining marks",
+            "use_stemmer": false,
+            "aggregation": "arithmetic mean of per-document F1",
+            "scale": "0-1",
+            "newlines": "replace LF with space, as in original notebook",
+            "invalid_reference_policy": "exclude if no Unicode word tokens",
+            "empty_prediction_policy": "include with zero ROUGE scores"
+        },
+        "bertscore_provenance": {
+            "status": "recomputed",
+            "num_samples": 800,
+            "model": "xlm-roberta-large",
+            "hash": "xlm-roberta-large_L17_no-idf_version=0.3.12(hug_trans=4.48.3)",
+            "device": "cuda",
+            "idf": false,
+            "rescale_with_baseline": false,
+            "bert_score_version": "0.3.13",
+            "transformers_version": "4.48.3",
+            "torch_version": "2.8.0+cu128",
+            "batch_size": 32,
+            "empty_prediction_policy": "zero"
+        },
+        "rouge_elapsed_seconds": 0.10474469400014641,
+        "input_sha256": "87c579b30b72e0801fcedb1e1847116e73ffa363e95bd6d4f2b0916b328a6696",
+        "input_filename": "ALLaM_summaries_gigaword-EN.jsonl",
+        "quality_control": {
+            "invalid_references_excluded": 0,
+            "empty_predictions_all_rows": 0,
+            "predictions_without_word_tokens_valid_rows": 0
+        },
+        "per_sample_file": "per_sample/ALLaM_RESULTS_gigaword-EN_per_sample.jsonl"
+    },
+    "evaluation_previous": {
+        "rouge": {
+            "rouge1": 0.2813542782453079,
+            "rouge2": 0.11160089574546747,
+            "rougeL": 0.253796131773394,
+            "rougeLsum": 0.2539862693569264
+        },
+        "bertscore": {
+            "precision": 0.8794417381286621,
+            "recall": 0.8716645240783691,
+            "f1": 0.8753370642662048
+        },
+        "BERTscor_model_type": "xlm-roberta-large",
+        "device info": "GPU: 1 × NVIDIA L4",
+        "num_samples": 800,
+        "evaluation_elapsed_time": "seconds: 2.94 = minutes: 0.05 = hours: 0.00",
+        "For LaTeX": "R1: 28.14 \\ R2: 11.16 \\ RL: 25.38 \\[6pt] P: 87.94 \\ R: 87.17 \\ F1: 87.53"
+    }
+}

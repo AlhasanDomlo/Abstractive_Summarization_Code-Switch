@@ -1,0 +1,89 @@
+{
+    "summarization": {
+        "model_used": "lightning-ai/llama-3.3-70b (LitAI)",
+        "dataset_file": "gem wiki lingua arabic test.jsonl",
+        "language": "Arabic",
+        "prompt_template": "قم بتلخيص هذا الخبر في كلمات قليلة:",
+        "gpu_info": "No GPU available",
+        "specified num_samples": 2000,
+        "Number of valid generated summaries": 2000,
+        "Number of valid reference summaries": 2000,
+        "summarization_elapsed_time": "seconds: 1162.53 = minutes: 19.38 = hours: 0.32"
+    },
+    "evaluation": {
+        "rouge": {
+            "rouge1": 0.15880124093459597,
+            "rouge2": 0.05020974542430307,
+            "rougeL": 0.13784522312186814,
+            "rougeLsum": 0.13784522312186814
+        },
+        "bertscore": {
+            "precision": 0.9025365516245365,
+            "recall": 0.8741900325119495,
+            "f1": 0.8875866368710995
+        },
+        "BERTscor_model_type": "xlm-roberta-large",
+        "device info": "ROUGE: CPU (x86_64); BERTScore: cuda",
+        "num_samples": 2000,
+        "evaluation_elapsed_time": "seconds: 17.83 = minutes: 0.30 = hours: 0.00",
+        "For LaTeX": "R1: 15.88 \\ R2: 5.02 \\ RL: 13.78 \\[6pt] P: 90.25 \\ R: 87.42 \\ F1: 88.76",
+        "rouge_num_samples": 2000,
+        "rouge_protocol": {
+            "name": "unicode_rouge_v1",
+            "implementation": "rouge-score",
+            "rouge_score_version": "0.1.2",
+            "regex_version": "2024.11.6",
+            "python_version": "3.12.11",
+            "unicode_version": "15.0.0",
+            "token_pattern": "[\\p{L}\\p{N}][\\p{L}\\p{M}\\p{N}]*",
+            "normalization": "NFC + lowercase; retain combining marks",
+            "use_stemmer": false,
+            "aggregation": "arithmetic mean of per-document F1",
+            "scale": "0-1",
+            "newlines": "replace LF with space, as in original notebook",
+            "invalid_reference_policy": "exclude if no Unicode word tokens",
+            "empty_prediction_policy": "include with zero ROUGE scores"
+        },
+        "bertscore_provenance": {
+            "status": "recomputed",
+            "num_samples": 2000,
+            "model": "xlm-roberta-large",
+            "hash": "xlm-roberta-large_L17_no-idf_version=0.3.12(hug_trans=4.48.3)",
+            "device": "cuda",
+            "idf": false,
+            "rescale_with_baseline": false,
+            "bert_score_version": "0.3.13",
+            "transformers_version": "4.48.3",
+            "torch_version": "2.8.0+cu128",
+            "batch_size": 32,
+            "empty_prediction_policy": "zero"
+        },
+        "rouge_elapsed_seconds": 1.2621145319999414,
+        "input_sha256": "3c25b5b0d429dfc0eef6348b062f8b63b7285e62f96b700703a33adb291323b7",
+        "input_filename": "llama_summaries_wikilingua arabic 2000.jsonl",
+        "quality_control": {
+            "invalid_references_excluded": 0,
+            "empty_predictions_all_rows": 0,
+            "predictions_without_word_tokens_valid_rows": 0
+        },
+        "per_sample_file": "per_sample/llama_RESULTS_wikilingua arabic 2000_per_sample.jsonl"
+    },
+    "evaluation_previous": {
+        "rouge": {
+            "rouge1": 0.01166645104895105,
+            "rouge2": 0.00375261477652782,
+            "rougeL": 0.011478253690753691,
+            "rougeLsum": 0.011540561383061382
+        },
+        "bertscore": {
+            "precision": 0.9025365114212036,
+            "recall": 0.874190092086792,
+            "f1": 0.8875865340232849
+        },
+        "BERTscor_model_type": "xlm-roberta-large",
+        "device info": "GPU: 1 × NVIDIA L4",
+        "num_samples": 2000,
+        "evaluation_elapsed_time": "seconds: 18.57 = minutes: 0.31 = hours: 0.01",
+        "For LaTeX": "R1: 1.17 \\ R2: 0.38 \\ RL: 1.15 \\[6pt] P: 90.25 \\ R: 87.42 \\ F1: 88.76"
+    }
+}
